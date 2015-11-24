@@ -6,7 +6,7 @@ Custom domains are useful if you want to be able to domain patch a Wii game's do
 
 Starting off
 ***
-
+First go to: [http://www.freenom.com/en/index.html?lang=en](http://www.freenom.com/en/index.html?lang=en)
 **Registering a domain name**
 
 Then register a domain name. For this guide, I'm going to assume your domain name will be altwfc.tk
