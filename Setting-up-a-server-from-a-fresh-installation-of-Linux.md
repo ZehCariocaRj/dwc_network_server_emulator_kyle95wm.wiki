@@ -64,6 +64,10 @@ This downloads a copy of the current state of the server scripts. It'll create a
 
 First, we'll set up Apache to forward all relevant requests to our server. There are some pre-made config files that you can use. Copy them to your Apache's sites-available dir by typing:
 
+sudo cp tools/apache-hosts/* /etc/apache2/sites-available
+
+After that, to prevent a problem with Apache complaining about not being able to find the server's fully qualified domain name, we need to add a line into Apache's config file. Open it by typing:
+
 `sudo nano /etc/apache2/apache2.conf`
 
 Add the following line at the bottom of the file. Warning, this is case-sensitive!
